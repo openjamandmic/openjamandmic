@@ -62,4 +62,4 @@ Nothing on the calendar yet. Open jams and open mics are on the way; follow alon
 
 ---
 
-<p align="center"><sub>© Open Jam &amp; Mic</sub></p>
+<p align="center"><sub>© 2026 OJAM PRODUCTIONS LLC. All rights reserved.<br />Open Jam &amp; Mic and oJam Pocket Jammer are from OJAM PRODUCTIONS LLC.</sub></p>
